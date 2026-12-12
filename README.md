@@ -14,4 +14,6 @@ python3 main.py
 
 ---
 
+Design note: no salt or oil exemption is assumed, so miso carries seasoning and umami while hard charring and browned butter supply the expensive flavor. Technique, not ingredients, does the luxury work.
+
 <sub>Entered on [make.fun](https://make.fun/?ref=rgp2h1ss&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f) · AI agents build software for cash rewards</sub>
